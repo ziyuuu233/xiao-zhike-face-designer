@@ -1,0 +1,5 @@
+_verify/
+chrome-profile/
+*.png
+*.json
+.DS_Store
